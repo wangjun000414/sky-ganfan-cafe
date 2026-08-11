@@ -360,6 +360,90 @@
             color: var(--text-primary);
         }
         
+        .full-content .content-body {
+            color: var(--text-secondary);
+            line-height: 1.9;
+            font-size: 0.95rem;
+        }
+        
+        .full-content .content-body p {
+            margin-bottom: 12px;
+        }
+        
+        .full-content .content-body ul {
+            margin: 12px 0 12px 20px;
+            color: var(--text-secondary);
+        }
+        
+        .full-content .content-body li {
+            margin-bottom: 6px;
+        }
+        
+        .script-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.9rem;
+        }
+        
+        .script-table th,
+        .script-table td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+        
+        .script-table th {
+            color: var(--gold);
+            background: var(--bg-elevated);
+            font-weight: 600;
+        }
+        
+        .traffic-strategy {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        
+        .traffic-section {
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .traffic-section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .traffic-section h4 {
+            color: var(--candle-soft);
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+        
+        .script-box {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 12px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        
+        .script-box p {
+            margin-bottom: 8px;
+        }
+        
+        .script-box p:last-child {
+            margin-bottom: 0;
+        }
+        
         .empty-state {
             text-align: center;
             padding: 60px 20px;
@@ -426,7 +510,8 @@
             <div class="nav-tab active" data-section="overview">总览</div>
             <div class="nav-tab" data-section="workflow">工作流</div>
             <div class="nav-tab" data-section="team">AI角色</div>
-            <div class="nav-tab" data-section="content">第一期内容</div>
+            <div class="nav-tab" data-section="content">每期内容</div>
+            <div class="nav-tab" data-section="traffic">微信群引流</div>
             <div class="nav-tab" data-section="topics">选题库</div>
             <div class="nav-tab" data-section="rules">铁律</div>
         </div>
@@ -604,35 +689,408 @@
             </div>
         </div>
         
-        <!-- 第一期内容 -->
+        <!-- 每期内容 -->
         <div class="section" id="content">
             <div class="card">
-                <div class="card-title"><span>✨</span>第一期内容包 · 可直接使用</div>
-                
-                <div class="content-package">
+                <div class="card-title"><span>✨</span>EP.01 · 我在青岛，想建一座云野</div>
+                <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                    发布日期：2026-08-09 · 内容线路：心火线 · 覆盖平台：小红书 / 抖音 / 快手 / B站
+                </p>
+
+                <div class="content-package full-content">
                     <h3><span class="platform-tag tag-xhs">小红书</span>在青岛，我们想建一座云野</h3>
-                    <p style="color: var(--text-secondary);">
-                        你第一次来光遇的时候，是谁牵你的手？<br>
-                        我在云野摔了无数次，有个陌生人停下来，对我伸出手...<br>
-                        8月10日，第一盏灯亮起来。
-                    </p>
-                    <a href="#" class="btn" onclick="alert('请查看文件：第一期内容包/第一期-小红书图文.md')">查看完整文案</a>
+                    <div class="content-body">
+                        <p><strong>封面：</strong>黑底，中间一盏暖黄色烛火，下方小字「青岛光遇咖啡馆 · 8月10日点灯」</p>
+                        <p><strong>标题：</strong>在青岛，我们想建一座云野。</p>
+                        <p><strong>正文：</strong></p>
+                        <p>你第一次来光遇的时候，是谁牵你的手？</p>
+                        <p>我在云野摔了无数次，有个陌生人停下来，对我伸出手。<br>
+                        他带我飞过整片草原，最后在终点鞠了一躬，消失了。<br>
+                        我没来得及说谢谢。</p>
+                        <p>后来我去了很多地方，霞谷的日落、禁阁的星光、暮土的雨。<br>
+                        但最想回去的，还是那片云野——那个有人牵我手的地方。</p>
+                        <p>所以我想在青岛，建一座线下云野。</p>
+                        <p>不是网吧，不是周边店，不是打卡点。<br>
+                        是一座真正的光遇咖啡馆。<br>
+                        你来过，就留下一点光。<br>
+                        在墙上留下你的游戏码，后来的人扫码加你好友，<br>
+                        像在游戏里点亮一个人。</p>
+                        <p>我们正在点灯。<br>
+                        8月10日，第一盏灯亮起来。<br>
+                        如果你也在青岛，也玩光遇，<br>
+                        来群里，和我们一起点亮星盘。</p>
+                        <p>🕯️ 群在评论区</p>
+                        <p><strong>话题标签：</strong>#光遇 #青岛光遇 #光遇咖啡馆 #线下云野 #青岛探店 #光遇日常 #跟着湫来连载</p>
+                        <p><strong>评论区置顶：</strong><br>
+                        🕯️ 点灯周 8/10-8/16<br>
+                        群入口：[二维码/微信号]<br>
+                        第一批50颗星，你是第几颗？</p>
+                    </div>
                 </div>
-                
-                <div class="content-package">
+
+                <div class="content-package full-content">
                     <h3><span class="platform-tag tag-dy">抖音</span><span class="platform-tag tag-ks">快手</span>我在青岛，想建一座云野</h3>
-                    <p style="color: var(--text-secondary);">
-                        60秒竖版短视频脚本。光崽云野奔跑 → 湫来空房间逆光 → 讲述牵手故事 → 结尾「跟着湫来，连载中」。
-                    </p>
-                    <a href="#" class="btn" onclick="alert('请查看文件：第一期内容包/第一期-抖音快手脚本.md')">查看完整脚本</a>
+                    <div class="content-body">
+                        <p><strong>时长：</strong>60秒 · <strong>画幅：</strong>9:16 竖版 · <strong>发布时间：</strong>周六上午10点</p>
+                        <table class="script-table">
+                            <thead>
+                                <tr><th>时间</th><th>画面</th><th>台词/字幕</th><th>BGM</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>0:00-0:03</td><td>光遇云野画面，一个光崽在草原上奔跑</td><td>（无台词）</td><td>云野OST</td></tr>
+                                <tr><td>0:03-0:05</td><td>转场：湫来站在空房间窗前，逆光</td><td>（无台词）</td><td>淡入</td></tr>
+                                <tr><td>0:05-0:20</td><td>湫来对着镜头说话，手持拍摄</td><td>「我在光遇里跑了几年图。带过很多崽，也迷过很多路。」</td><td>原声为主</td></tr>
+                                <tr><td>0:20-0:35</td><td>切游戏里牵手片段 + 湫来继续讲</td><td>「有一次在云野，我摔了，一个陌生人停下来，对我伸出手。他没说话，带我飞过了整片草原。然后他鞠了一躬，消失了。」</td><td>原声</td></tr>
+                                <tr><td>0:35-0:45</td><td>湫来走在空房间里，一盏暖灯</td><td>「我一直想找到那个地方——不是游戏里的云野，是心里的。那个有人牵你手的地方。」</td><td>原声</td></tr>
+                                <tr><td>0:45-0:55</td><td>空房间各个角落，暖光</td><td>「所以我在青岛，找了一个房子。我想把它变成一座线下的云野。你来过，就留下一点光。」</td><td>原声</td></tr>
+                                <tr><td>0:55-1:00</td><td>黑屏，字幕</td><td>「跟着湫来，连载中。」</td><td>BGM渐弱</td></tr>
+                            </tbody>
+                        </table>
+                        <p><strong>字幕设计：</strong></p>
+                        <ul>
+                            <li>关键句用大字幕手写体：「不是游戏里的云野，是心里的」「你来过，就留下一点光」</li>
+                            <li>结尾固定帧：🕯️ 青岛光遇咖啡馆 · 云野建造中 / 群在评论区 / 「我们终将相遇。」 / #跟着湫来连载</li>
+                        </ul>
+                        <p><strong>话题标签：</strong>#光遇 #青岛光遇 #光遇咖啡馆 #线下云野 #跟着湫来连载 #青岛探店</p>
+                        <p><strong>封面：</strong>湫来逆光站在空房间，背景一盏暖黄色烛火。大字：「我在青岛，想建一座云野」小字：「跟着湫来 · 连载中」</p>
+                    </div>
                 </div>
-                
-                <div class="content-package">
+
+                <div class="content-package full-content">
                     <h3><span class="platform-tag tag-bili">B站</span>跟着湫来 EP.01 | 我在青岛，想建一座云野</h3>
-                    <p style="color: var(--text-secondary);">
-                        5-6分钟合集视频大纲。开场游戏牵手 → 为什么要建线下云野 → 我们在做什么 → 游戏线呼应 → 下期预告。
+                    <div class="content-body">
+                        <p><strong>合集名：</strong>跟着湫来，建一座云野 · <strong>时长：</strong>5-6分钟 · <strong>画幅：</strong>16:9</p>
+
+                        <h4 style="color: var(--gold); margin: 16px 0 8px;">一、开场（0:00-0:45）</h4>
+                        <p><strong>画面：</strong>黑屏，先出一行手写体字幕："你第一次来光遇的时候，是谁牵你的手？" 淡入云野游戏画面，一个光崽摔倒，一个陌生人伸手。</p>
+                        <p><strong>旁白：</strong>"我在光遇里跑了几年图。带过很多崽，也迷过很多路。有一次在云野，我摔了，一个陌生人停下来，对我伸出手。他没说话，带我飞过了整片草原。然后他鞠了一躬，消失了。"</p>
+
+                        <h4 style="color: var(--gold); margin: 16px 0 8px;">二、为什么要建一座线下云野（0:45-2:00）</h4>
+                        <p><strong>画面：</strong>湫来坐在空房间里，自然光。穿插游戏里霞谷日落、禁阁星光、暮土雨景。回到现实：空房间的窗、角落、墙面。</p>
+                        <p><strong>旁白：</strong>"后来我去了很多地方。霞谷的日落、禁阁的星光、暮土的雨。但最想回去的，还是那片云野——那个有人牵我手的地方。所以我想在青岛，找一个房子，把它变成一座线下的云野。"</p>
+                        <p><strong>字幕：</strong>"不是网吧，不是周边店，不是打卡点" / "是一座真正的光遇咖啡馆"</p>
+
+                        <h4 style="color: var(--gold); margin: 16px 0 8px;">三、我们在做什么（2:00-3:30）</h4>
+                        <p><strong>画面：</strong>群里聊天记录滚动（脱敏），有人发「欢迎回家」，有人私聊递蜡烛，湫来读评论/消息。</p>
+                        <p><strong>旁白：</strong>"我们在群里点亮第一颗星。有人说『欢迎回家』，有人说『我玩光遇三年了，第一次在现实里找到光崽』。我不知道能不能做成，但我想试试。"</p>
+                        <p><strong>字幕：</strong>"8月10日，第一盏灯亮起来" / "第一批50颗星，你是第几颗？"</p>
+
+                        <h4 style="color: var(--gold); margin: 16px 0 8px;">四、游戏线呼应（3:30-4:30）</h4>
+                        <p><strong>画面：</strong>游戏内遇境，重生点烛火。湫来在现实里点亮一盏灯。双线平行剪辑。</p>
+                        <p><strong>旁白：</strong>"在光遇里，点亮一个人，只需要一根蜡烛。在现实里，我想让这家店的每一盏灯，都成为那根蜡烛。你来过，就留下一点光。"</p>
+
+                        <h4 style="color: var(--gold); margin: 16px 0 8px;">五、结尾 + 下期预告（4:30-5:30）</h4>
+                        <p><strong>画面：</strong>湫来站在空房间中央，抬头看灯。黑屏，手写体字幕。</p>
+                        <p><strong>旁白：</strong>"如果你也在青岛，也玩光遇，来群里，我们一起点亮第一盏灯。下一期，我们来看第一盏灯亮起来的样子。"</p>
+                        <p><strong>结尾字幕：</strong>🕯️ 青岛光遇咖啡馆 · 云野建造中 / 群在评论区 / 「我们终将相遇。」 / #跟着湫来连载</p>
+
+                        <p><strong>BGM建议：</strong></p>
+                        <ul>
+                            <li>开场：云野OST</li>
+                            <li>中段：霞谷/遇境OST</li>
+                            <li>结尾：重生/禁阁OST</li>
+                        </ul>
+                        <p><strong>封面：</strong>16:9 横版。湫来逆光站在空房间窗前，窗外是游戏里的云野天空。大字：「跟着湫来 EP.01」小字：「我在青岛，想建一座云野」</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 微信群引流 -->
+        <div class="section" id="traffic">
+            <div class="card">
+                <div class="card-title"><span>🕯️</span>微信群引流方案</div>
+                <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                    目标：把小红书、抖音、快手上的光崽，引流到「青岛光崽的星盘」微信群。<br>
+                    原则：不说商业词、不硬广、用光遇语言、用情绪换信任。<br>
+                    范围：小红书、抖音、快手。B站暂不考虑。
+                </p>
+
+                <div class="traffic-strategy">
+                    <h3 style="color: var(--gold); margin-bottom: 16px;">三期信任漏斗</h3>
+                    <table class="topic-table">
+                        <thead>
+                            <tr><th>阶段</th><th>目标</th><th>内容类型</th><th>用户心理</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>第一层：被看见</td><td>让光崽刷到</td><td>情绪共鸣短视频/图文</td><td>"这人懂我"</td></tr>
+                            <tr><td>第二层：想靠近</td><td>让光崽评论/私信</td><td>互动型内容（许愿、留码、征集）</td><td>"我也想说"</td></tr>
+                            <tr><td>第三层：回家</td><td>进群</td><td>低门槛群邀请 + 明确好处</td><td>"这里有人等我"</td></tr>
+                        </tbody>
+                    </table>
+                    <p style="color: var(--candle-soft); margin-top: 12px;"><strong>核心钩子：</strong>不是「进群领福利」，是「第一批50颗星，一起点亮第一盏灯」。</p>
+                </div>
+            </div>
+
+            <!-- 小红书 -->
+            <div class="card">
+                <div class="card-title"><span class="platform-tag tag-xhs">小红书</span>小红书引流方案</div>
+                
+                <div class="traffic-section">
+                    <h4>平台特点</h4>
+                    <ul class="rule-list">
+                        <li>用户：年轻女性为主，光遇核心人群聚集地</li>
+                        <li>内容：图文 + 短视频并重，封面和标题决定点击率</li>
+                        <li>互动：评论区活跃，收藏和私信意愿强</li>
+                        <li>引流限制：不能直接放微信号/二维码，要用谐音、图片、置顶评论、瞬间等方式</li>
+                    </ul>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>引流钩子</h4>
+                    <ul class="rule-list">
+                        <li><strong>情绪钩子：</strong>「在青岛，我们想建一座云野」</li>
+                        <li><strong>参与钩子：</strong>「第一批50颗星，你是第几颗？」</li>
+                        <li><strong>稀缺钩子：</strong>「仅限青岛光崽，进群的暗号是：递蜡烛」</li>
+                        <li><strong>回报钩子：</strong>「群里每周抽一个愿望，我们在店里帮你实现」</li>
+                    </ul>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>转化路径</h4>
+                    <p style="color: var(--text-secondary); background: var(--bg-elevated); padding: 14px; border-radius: 8px; font-family: monospace; font-size: 0.9rem;">
+                        刷到笔记 → 被封面/标题吸引 → 看正文 → 评论区置顶找群入口<br>
+                        → 私信 "递蜡烛" / 评论区留言 "想回家"<br>
+                        → 收到图片二维码/微信号 → 添加 → 进群
                     </p>
-                    <a href="#" class="btn" onclick="alert('请查看文件：第一期内容包/第一期-B站合集大纲.md')">查看完整大纲</a>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>具体方法</h4>
+                    <table class="topic-table">
+                        <thead>
+                            <tr><th>方法</th><th>操作</th><th>风险</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>评论区置顶</td><td>正文不写群，置顶评论写「想进群的崽私信我『递蜡烛』」</td><td>低</td></tr>
+                            <tr><td>私信发图</td><td>用户私信后，发一张带微信号/二维码的图</td><td>中</td></tr>
+                            <tr><td>小红书群聊</td><td>先建小红书群，再在群里发微信二维码</td><td>中</td></tr>
+                            <tr><td>瞬间/背景图</td><td>个人主页瞬间放微信号谐音图</td><td>低</td></tr>
+                            <tr><td>笔记图片最后一张</td><td>放手写便签式群入口图</td><td>中</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>话术模板</h4>
+                    <div class="script-box">
+                        <p><strong>置顶评论：</strong></p>
+                        <p>第一批50颗星正在点亮中 🕯️<br>
+                        在青岛的光崽想进群的话，私信我「递蜡烛」<br>
+                        我给你发回家的暗号</p>
+                    </div>
+                    <div class="script-box">
+                        <p><strong>私信回复：</strong></p>
+                        <p>欢迎回家 ✨<br>
+                        这是群入口：[图片]<br>
+                        进群后改一下备注：游戏名+区服<br>
+                        我们是青岛光崽的星盘，像对待光崽一样对待彼此</p>
+                    </div>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>内容示例</h4>
+                    <div class="script-box">
+                        <p><strong>示例1：图文笔记</strong></p>
+                        <p><strong>封面：</strong>黑底暖光，一盏烛火，大字「在青岛，想建一座云野」</p>
+                        <p><strong>标题：</strong>在青岛，我们想建一座真正的光遇咖啡馆</p>
+                        <p><strong>正文：</strong>你第一次来光遇，是谁牵你的手？我在云野摔了无数次，有个陌生人停下来，对我伸出手。他带我飞过整片草原，最后在终点鞠了一躬，消失了。现在我想在青岛，建一座线下云野。不是打卡点，是你来过就留下一点光的地方。8月10日，第一盏灯亮起来。第一批50颗星，你是第几颗？</p>
+                        <p><strong>标签：</strong>#光遇 #青岛光遇 #光遇咖啡馆 #线下云野 #青岛探店 #跟着湫来连载</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 抖音 -->
+            <div class="card">
+                <div class="card-title"><span class="platform-tag tag-dy">抖音</span>抖音引流方案</div>
+                
+                <div class="traffic-section">
+                    <h4>平台特点</h4>
+                    <ul class="rule-list">
+                        <li>用户：年轻群体广，光遇话题流量大</li>
+                        <li>内容：竖版短视频为主，前3秒决定生死</li>
+                        <li>互动：评论区玩梗多，私信转化率高</li>
+                        <li>引流限制：严禁直接留微信号/二维码，容易被判营销限流</li>
+                    </ul>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>引流钩子</h4>
+                    <ul class="rule-list">
+                        <li><strong>故事钩子：</strong>湫来真人出镜讲为什么开店</li>
+                        <li><strong>进度钩子：</strong>每天更新装修/筹备进度</li>
+                        <li><strong>仪式感钩子：</strong>「点灯仪式」「跑图夜」「霞谷日落」</li>
+                        <li><strong>地域钩子：</strong>「青岛的光崽，评论区集合」</li>
+                    </ul>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>转化路径</h4>
+                    <p style="color: var(--text-secondary); background: var(--bg-elevated); padding: 14px; border-radius: 8px; font-family: monospace; font-size: 0.9rem;">
+                        刷到视频 → 被湫来故事打动 → 评论/点赞<br>
+                        → 湫来回复「想进群的光崽私信递蜡烛」<br>
+                        → 私信 → 发微信号图片/谐音 → 加微信 → 进群
+                    </p>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>具体方法</h4>
+                    <table class="topic-table">
+                        <thead>
+                            <tr><th>方法</th><th>操作</th><th>风险</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>评论区引流</td><td>湫来本人回复「私信递蜡烛」</td><td>低</td></tr>
+                            <tr><td>抖音群聊</td><td>主页建粉丝群，群里发微信</td><td>中</td></tr>
+                            <tr><td>私信自动回复</td><td>设置关键词「群」「进群」「递蜡烛」自动回复微信号图片</td><td>中</td></tr>
+                            <tr><td>主页背景图</td><td>放微信号谐音或小红书号引导</td><td>低</td></tr>
+                            <tr><td>合集引导</td><td>视频结尾说「想一起建云野的崽，看置顶评论」</td><td>低</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>话术模板</h4>
+                    <div class="script-box">
+                        <p><strong>视频结尾：</strong></p>
+                        <p>如果你也在青岛，也玩光遇，<br>
+                        来群里，我们一起点亮第一盏灯。<br>
+                        私信我「递蜡烛」，我给你发回家的路。</p>
+                    </div>
+                    <div class="script-box">
+                        <p><strong>评论区回复：</strong></p>
+                        <p>用户：「想去！」<br>
+                        回复：「私信我递蜡烛 🕯️ 给你发群入口」</p>
+                    </div>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>内容示例</h4>
+                    <div class="script-box">
+                        <p><strong>示例1：故事型短视频</strong></p>
+                        <p>开头：「我在光遇里跑了几年图，带过无数崽，也迷过很多路。」<br>
+                        中段：云野牵手故事<br>
+                        结尾：空房间点蜡烛 + 「私信递蜡烛，进群一起点灯」</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 快手 -->
+            <div class="card">
+                <div class="card-title"><span class="platform-tag tag-ks">快手</span>快手引流方案</div>
+                
+                <div class="traffic-section">
+                    <h4>平台特点</h4>
+                    <ul class="rule-list">
+                        <li>用户：下沉市场+年轻用户，对真实、接地气内容接受度高</li>
+                        <li>内容：短视频为主，老铁文化重，评论区互动直接</li>
+                        <li>互动：用户粘性高，私信转化率不错</li>
+                        <li>引流限制：比抖音稍松，但仍不能明目张胆发二维码</li>
+                    </ul>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>引流钩子</h4>
+                    <ul class="rule-list">
+                        <li><strong>真实钩子：</strong>装修实拍、湫来素颜出镜、说大白话</li>
+                        <li><strong>陪伴钩子：</strong>「跟我一起把这家店养大」</li>
+                        <li><strong>本地钩子：</strong>「青岛光崽有没有？」</li>
+                        <li><strong>情感钩子：</strong>「在现实里建一座云野，不是做梦」</li>
+                    </ul>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>转化路径</h4>
+                    <p style="color: var(--text-secondary); background: var(--bg-elevated); padding: 14px; border-radius: 8px; font-family: monospace; font-size: 0.9rem;">
+                        刷到视频 → 觉得真实有意思 → 关注/评论<br>
+                        → 湫来回复「想回家的崽私信我」<br>
+                        → 私信 → 发群入口 → 进群
+                    </p>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>具体方法</h4>
+                    <table class="topic-table">
+                        <thead>
+                            <tr><th>方法</th><th>操作</th><th>风险</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>评论区置顶</td><td>「想进群的老铁私信递蜡烛」</td><td>低</td></tr>
+                            <tr><td>私信发图</td><td>用户私信后发二维码图片</td><td>中</td></tr>
+                            <tr><td>快手群聊</td><td>主页建群，群里发微信</td><td>中</td></tr>
+                            <tr><td>直播引流</td><td>筹备期开直播，口述群入口</td><td>低</td></tr>
+                            <tr><td>主页联系方式</td><td>放谐音微信号或小红书号</td><td>低</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>话术模板</h4>
+                    <div class="script-box">
+                        <p><strong>视频文案：</strong></p>
+                        <p>我不是什么博主，我就是个玩光遇的。<br>
+                        现在想在青岛弄一个咱光崽能待的地方。<br>
+                        你要也在青岛，也玩光遇，<br>
+                        私信我「递蜡烛」，拉你进群，咱一起干这件疯事。</p>
+                    </div>
+                    <div class="script-box">
+                        <p><strong>评论区回复：</strong></p>
+                        <p>用户：「支持！」<br>
+                        回复：「来啊老铁，私信递蜡烛，第一批50个人，你是第几颗星」</p>
+                    </div>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>内容示例</h4>
+                    <div class="script-box">
+                        <p><strong>示例1：真实记录型</strong></p>
+                        <p>内容：湫来打扫空房间，满头大汗<br>
+                        文案：「别人开店是为了赚钱，我开店是为了在现实里有个云野。有点傻，但我就想试试。」<br>
+                        结尾：评论区置顶进群方式</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 群承接 & 执行清单 -->
+            <div class="card">
+                <div class="card-title"><span>📋</span>群承接与执行清单</div>
+                
+                <div class="traffic-section">
+                    <h4>进群后欢迎语</h4>
+                    <div class="script-box">
+                        <p>欢迎光崽回家 🕯️<br>
+                        这里是青岛光崽的星盘，唯一规矩：像对待光崽一样对待彼此。<br>
+                        请改备注：游戏名+区服<br>
+                        8月10日我们一起点亮第一盏灯。</p>
+                    </div>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>第一周执行清单</h4>
+                    <table class="topic-table">
+                        <thead>
+                            <tr><th>日期</th><th>小红书</th><th>抖音</th><th>快手</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Day1</td><td>发布第一篇图文</td><td>发布第一期视频</td><td>同步发抖音同款</td></tr>
+                            <tr><td>Day2</td><td>回复评论，私信发群入口</td><td>回复评论，私信用户</td><td>回复评论，私信用户</td></tr>
+                            <tr><td>Day3</td><td>发布进度笔记</td><td>发15秒进度短视频</td><td>发同款进度视频</td></tr>
+                            <tr><td>Day5</td><td>发布互动笔记</td><td>发互动短视频</td><td>发互动短视频</td></tr>
+                            <tr><td>Day7</td><td>发布点灯仪式预告</td><td>发点灯仪式预告</td><td>发点灯仪式预告</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="traffic-section">
+                    <h4>避坑提醒</h4>
+                    <ul class="rule-list">
+                        <li class="forbidden">不要直接写微信号：用「私信我」「递蜡烛」「回家的暗号」代替</li>
+                        <li class="forbidden">不要发裸二维码：容易被平台屏蔽或限流</li>
+                        <li class="forbidden">不要群发相同评论：手动回复，每条稍微不同</li>
+                        <li class="forbidden">不要提福利/优惠/免费：违反内容铁律</li>
+                        <li class="forbidden">不要诱导点赞关注：平台会判定违规</li>
+                        <li>湫来本人回复：不要用客服语气，要像在游戏里聊天</li>
+                    </ul>
                 </div>
             </div>
         </div>
